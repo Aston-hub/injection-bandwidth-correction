@@ -41,8 +41,8 @@ same convolution orientation and replicate boundary handling.
 ## What is not included
 
 - The 40 test images (GF-2, WV-2, QuickBird, GF-1; ten per sensor) and the
-  Wald-degraded copies. They come from the public benchmark of Deng *et al.*
-  (2022).
+  Wald-degraded copies. They come from PSData4, the four-sensor subset of
+  PSData.
 - The 22 host implementations and their outputs.
 - PSNR, Q2n, SAM, ERGAS, SCC, QNR, $D_\lambda$, $D_s$, and downstream
   metric code. The correction operator is independent of these metrics.
@@ -164,17 +164,18 @@ h_at_fms(gnyq=0.26, ratio=4, kappa=kappa_star(0.26))
 python -m unittest discover -s tests -v
 ```
 
-## Benchmark data
+## Data source
 
-The 40-image benchmark used in the manuscript is described in:
+The experiments in the manuscript use the 40 test images (ten per sensor)
+from PSData4, the four-sensor subset of PSData:
 
-> L.-J. Deng, G. Vivone, M. E. Paoletti, G. Scarpa, J. He, Y. Zhang,
-> J. Chanussot, and A. Plaza, “Machine learning in pansharpening: A benchmark,
-> from shallow to deep networks,” *IEEE Geoscience and Remote Sensing
-> Magazine*, vol. 10, no. 3, pp. 279–315, Sep. 2022.
+> Y. L. Zhang and Y. Sun, “PSData: A large-scale general pan-sharpening
+> dataset,” GitHub repository, 2021. [Online]. Available:
+> <https://github.com/yisun98/PSData>
 
-The images are not redistributed here. Prepare paired PAN/MS arrays and host
-outputs in the normalized HWC format described above.
+The images are not redistributed here. Obtain them from PSData and prepare
+paired PAN/MS arrays and host outputs in the normalized HWC format described
+above.
 
 ## Citation
 
