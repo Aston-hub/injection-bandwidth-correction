@@ -1,9 +1,6 @@
 MIT License
 
 Copyright (c) 2026 Chongzhuo Xiao, Haijiang Sun, Yide Liu, Zhouchang Chen
-
-Portions of the MTF kernel construction are adapted from the open-source
-py_pansharpening toolbox:
 Copyright (c) 2020 anjing_guo
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
